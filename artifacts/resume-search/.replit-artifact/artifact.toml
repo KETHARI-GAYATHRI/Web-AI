@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "AI Resume Search Platform"
+version = "1.0.0"
+id = "artifacts/resume-search"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 18251
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/resume-search run dev"
+
+[services.env]
+PORT = "18251"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/resume-search", "run", "build"]
+publicDir = "artifacts/resume-search/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

@@ -1,0 +1,48 @@
+Build a complete, modern, and professional web UI for an AI-powered Resume Search platform. The UI should be responsive, intuitive, and suitable for HR/Admin users. Include the following pages with these components:
+
+1. Login / Signup Page
+- Logo (top center or left)
+- Page title: “HR Login” / “Sign Up”
+- Input fields: Email, Password
+- Buttons: “Login”, “Sign Up” (if new)
+- Forgot Password link
+- Background: subtle gradient or professional blue/white
+- Optional illustration of HR or resumes
+
+2. Dashboard
+- Top Navigation Bar: Logo (left), HR/Admin profile icon (right), optional notifications icon
+- Search Bar: placeholder “Enter job description or keywords…”, button “Search Candidates”
+- Filters Sidebar (left): Skills (multi-select), Experience (range slider), Education (dropdown), Location (text/dropdown)
+- Candidate Summary Cards: Total resumes uploaded, Top 5 skills, Number of candidates matching search
+- Main Area: Quick stats charts (pie chart for top skills, bar chart for experience levels)
+
+3. Resume Upload Page
+- Drag-and-drop area for multiple files
+- Button: “Upload Resumes”
+- Table/List of uploaded resumes: Candidate Name, Upload Date, Parsing Status (Pending/Completed), Actions (View/Delete)
+- Optional: Progress bar for batch upload
+
+4. Search Results Page
+- Search Summary: e.g., “10 candidates found for ‘Python Developer’”
+- Candidate Cards: Name, Skills (tags), Experience, Education, AI Relevance Score (0-100%), Button “View Full Resume”
+- Sorting & Filters: sort by relevance, experience, skills match
+
+5. Candidate Details Page
+- Candidate Name & Contact Info
+- Resume preview (parsed text)
+- Skills highlighted
+- AI-generated Summary: Short candidate fit description, Suggested Interview Questions
+- Buttons: “Shortlist”, “Reject”, “Download Resume PDF”
+
+6. Reports Page
+- Charts: Top skills (pie), Experience distribution (bar), Education level distribution
+- Export options: “Export Selected Candidates” (PDF/CSV)
+- Filters for charts: Date range, department/job role
+
+Design Style & Branding:
+- Color Palette: Primary Blue (#1E3A8A), Secondary White (#FFFFFF), Accent Light Gray (#F3F4F6), Highlights Soft Blue (#60A5FA)
+- Typography: Headings bold (e.g., Poppins/Roboto), Body regular and readable, Buttons bold and clear
+- Icons & Illustrations: Upload, Search, AI/Analytics, Candidate profile icons
+- Overall Style: Clean, modern, professional, HR-dashboard look, mobile-responsive
+
+Deliverable: Figma-style mockups OR HTML/CSS components for all pages. Ensure consistency, professional layout, and interactivity hints.
